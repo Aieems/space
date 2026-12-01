@@ -1,0 +1,9 @@
+.news-section__grid{
+    display: flex;
+    gap: 20px;
+    margin-top: 60px;
+}
+
+.news-section{
+    padding-top: 60px;
+}

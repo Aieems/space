@@ -1,0 +1,25 @@
+.arrow {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  width: 60px;
+  height: auto;
+  cursor: pointer;
+  pointer-events: auto;
+  animation: bounce 2s infinite;
+  filter: invert(1) drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  40% {
+    transform: translateX(-50%) translateY(-15px);
+  }
+  60% {
+    transform: translateX(-50%) translateY(-8px);
+  }
+}

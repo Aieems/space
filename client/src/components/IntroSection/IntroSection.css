@@ -1,0 +1,23 @@
+.intro-section {
+  position: absolute; /* было fixed */
+  top: 40%;
+  left: 5%;
+  z-index: 5;
+  text-align: left;
+  pointer-events: none;
+  max-width: 600px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.intro-section h1 {
+  font-size: 3rem;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.intro-section p {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #aaa;
+}

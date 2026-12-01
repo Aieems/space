@@ -1,0 +1,11 @@
+h2{
+    color: white;
+    padding-bottom: 30px;
+}
+
+.photoGallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}

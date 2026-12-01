@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.Header {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #000;
+  z-index: 1;
+}
+
+.news {
+  position: relative;
+  padding: 60px 50px;
+  background-color: #000000;
+  color: white;
+  min-height: 100vh;
+  z-index: 2;
+  /* overflow-y: auto — УБРАТЬ! */
+}
+
+.gallery{
+  background-color: #000;
+}
+

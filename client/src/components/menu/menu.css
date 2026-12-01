@@ -1,0 +1,84 @@
+/* Обертка для всего меню */
+.menu-container {
+    position: fixed;
+    top: 40px;
+    left: 20px;
+    right: 20px;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;  /* Меню слева, иконки справа */
+    align-items: center;
+    width: auto;
+}
+
+/* Основное меню */
+.menu {
+    display: flex;
+    gap: 20px;
+    font-size: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    display: flex;
+    align-items: center;
+}
+
+.menu a {
+    color: #aaa;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.3s;
+    padding: 5px 10px;
+}
+
+.menu a:hover {
+    color: #ffffff;
+}
+
+/* Блок с иконками */
+.icons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.icons img {
+    width: 40px;        /* Задаем размер иконок */
+    height: 40px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.icons img:hover {
+    opacity: 0.7;
+}
+
+/* Логотип */
+.menu img {
+    width: 40px;        /* Размер логотипа */
+    height: auto;
+}
+
+.logo{
+    width: 40px;        /* Задаем размер иконок */
+    height: 40px;
+}
+
+.menu-container {
+  position: relative !important;
+  z-index: 10000 !important; /* поднимаем меню над всем */
+}
+
+.icons {
+  position: relative !important;
+  z-index: 10001 !important; /* иконки ещё выше */
+  pointer-events: auto !important; /* разрешаем клики */
+}
+
+.icons img {
+  pointer-events: auto !important;
+  cursor: pointer;
+}
