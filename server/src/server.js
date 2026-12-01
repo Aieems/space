@@ -1,6 +1,6 @@
 const express = require("express");
 const cors = require("cors");
-const { pool } = require("./db");
+const { pool, databaseTarget } = require("./db");
 const { initDb, loadState, saveState, resetState } = require("./persist");
 const { preview, archiveYear } = require("../lib/archive");
 const { gallery, skyEvents } = require("./nasa");
@@ -328,6 +328,6 @@ initDb()
     });
   })
   .catch((error) => {
-    console.error("Не удалось подключиться к PostgreSQL space.", error.message);
+    console.error(`Не удалось подключиться к PostgreSQL ${databaseTarget()}.`, error.message);
     process.exit(1);
   });
