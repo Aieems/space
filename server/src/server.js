@@ -1,3 +1,5 @@
+const path = require("path");
+const fs = require("fs");
 const express = require("express");
 const cors = require("cors");
 const { pool, databaseTarget } = require("./db");
@@ -314,6 +316,18 @@ app.post("/api/reset", async (_req, res, next) => {
     next(error);
   }
 });
+
+const clientDir = path.join(__dirname, "../../client/dist");
+if (fs.existsSync(clientDir)) {
+  app.use(express.static(clientDir));
+  app.use((req, res, next) => {
+    if (req.path.startsWith("/api")) {
+      next();
+      return;
+    }
+    res.sendFile(path.join(clientDir, "index.html"));
+  });
+}
 
 app.use((error, _req, res, _next) => {
   console.error(error);
